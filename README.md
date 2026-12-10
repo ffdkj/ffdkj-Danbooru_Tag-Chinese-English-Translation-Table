@@ -1,10 +1,10 @@
 # Danbooru Tag 中英文对照表 
 
-![Tag Count](https://count.getloli.com/@ffdkj_tags?name=ffdkj&theme=booru-lewd&padding=6&offset=0&align=center&scale=2&pixelated=1&darkmode=auto&num=341696) 
+![Tag Count](https://count.getloli.com/@ffdkj_tags?name=ffdkj&theme=booru-lewd&padding=6&offset=0&align=center&scale=2&pixelated=1&darkmode=auto&num=341852) 
 
 ## ***每日更新 !***
 
-截止12月10日 03:28 已收录并翻译 **341696**+ 条标签。
+截止12月11日 03:26 已收录并翻译 **341852**+ 条标签。
 
 收录所有 post_count >= 10 的 tag，使用人工智能 **Gemini 3.5 Flash-lite** 翻译 + 能工智人校对。
 
